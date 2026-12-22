@@ -167,8 +167,14 @@
     </div>
 
     <div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 4px">
-      <a href="https://arxiv.org/abs/2606.06158" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; background: var(--ink); color: var(--paper); text-decoration: none; font-family: 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 500" style-hover="background: var(--accent)">
-        <span style="font-family: 'IBM Plex Mono', monospace; opacity: 0.6">arXiv</span> Paper
+      <a href="https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01241.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; background: var(--ink); color: var(--paper); text-decoration: none; font-family: 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 500" style-hover="background: var(--accent)">
+        <span style="font-family: 'IBM Plex Mono', monospace; opacity: 0.6">BMVC</span> Paper
+      </a>
+      <a href="https://doi.org/10.5244/c.40.297" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-family: 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 500" style-hover="background: var(--ink); color: var(--paper)">
+        <span style="font-family: 'IBM Plex Mono', monospace; opacity: 0.5">DOI</span> 10.5244/c.40.297
+      </a>
+      <a href="https://arxiv.org/abs/2606.06158" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-family: 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 500" style-hover="background: var(--ink); color: var(--paper)">
+        <span style="font-family: 'IBM Plex Mono', monospace; opacity: 0.5">arXiv</span> Preprint
       </a>
       <a href="assets/BMVC_Poster.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-family: 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 500" style-hover="background: var(--ink); color: var(--paper)">
         <span style="font-family: 'IBM Plex Mono', monospace; opacity: 0.5">PDF</span> Poster
@@ -512,6 +518,7 @@ title     = &#123;Adaptive Tokenisation Via Temporal Redundancy Masking And Late
 booktitle = &#123;37th British Machine Vision Conference 2026, &#123;BMVC&#125; 2026, Lancaster, UK, November 23-26, 2026&#125;,
 publisher = &#123;BMVA&#125;,
 year      = &#123;2026&#125;,
+doi       = &#123;10.5244/c.40.297&#125;,
 url       = &#123;https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01241.pdf&#125;
 &#125;</pre>
     </div>
@@ -589,7 +596,7 @@ const ABL = [
   { name: 'Linear interpolation', psnr: '26.30', ssim: '0.814', lpips: '0.215', fvd: '579.86' },
   { name: 'LIT (ours)', psnr: '28.27', ssim: '0.856', lpips: '0.187', fvd: '312.66', ours: true }
 ];
-const BIB = '@inproceedings{Dave_2026_BMVC,\nauthor    = {Kevin Dave and Sai Aditya Patkuri and Chhaya Kumar Das and Gouranga Bala and Rajesh Kumar S A and Venkatesh Babu Radhakrishnan},\ntitle     = {Adaptive Tokenisation Via Temporal Redundancy Masking And Latent Inpainting},\nbooktitle = {37th British Machine Vision Conference 2026, {BMVC} 2026, Lancaster, UK, November 23-26, 2026},\npublisher = {BMVA},\nyear      = {2026},\nurl       = {https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01241.pdf}\n}';
+const BIB = '@inproceedings{Dave_2026_BMVC,\nauthor    = {Kevin Dave and Sai Aditya Patkuri and Chhaya Kumar Das and Gouranga Bala and Rajesh Kumar S A and Venkatesh Babu Radhakrishnan},\ntitle     = {Adaptive Tokenisation Via Temporal Redundancy Masking And Latent Inpainting},\nbooktitle = {37th British Machine Vision Conference 2026, {BMVC} 2026, Lancaster, UK, November 23-26, 2026},\npublisher = {BMVA},\nyear      = {2026},\ndoi       = {10.5244/c.40.297},\nurl       = {https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01241.pdf}\n}';
 
 const ALGO = [
   { kind: 'stage', body: 'Stage 1 \u00b7 Training' },
